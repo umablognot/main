@@ -15,7 +15,7 @@
         <Archive sha1sum="4d26f4bacf8e6fbecd0b4def73cffb75042b54dd" type="targz">https://github.com/dgutov/mmm-mode/archive/refs/tags/0.5.11.tar.gz</Archive>
         <BuildDependencies>
             <Dependency versionFrom="26.3">emacs</Dependency>
-            <Dependency>gtk2-devel</Dependency>
+            <Dependency>texinfo</Dependency>
         </BuildDependencies>
     </Source>
 
@@ -36,6 +36,13 @@
     </Package>
 
     <History>
+        <Update release="3">
+            <Date>2026-11-29</Date>
+            <Version>0.5.11</Version>
+            <Comment>Fix build: new source has no configure script, build with upstream Makefile, add texinfo builddep.</Comment>
+            <Name>Community</Name>
+            <Email>admin@pisilinux.org</Email>
+        </Update>
         <Update release="2">
             <Date>2026-11-28</Date>
             <Version>0.5.11</Version>
